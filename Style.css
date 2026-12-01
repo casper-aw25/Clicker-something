@@ -1,44 +1,72 @@
 body {
-    background-color: #111827;
-    color: white;
-    font-family: Arial, sans-serif;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    height: 100vh;
-    margin: 0;
-  }
-  
-  .container {
-    
-  }
-  
-  h1 {
-   
-  }
- 
-  .score-board {
-    background-color: #1f2937;
-    padding: 10px 25px;
-    border-radius: 10px;
-    margin-bottom: 30px;
-  }
-  
-  .score-board p {
-    
-  }
-  
-  #score {
-    
-  }
-  
-  
-  #click-target {
-   
-  }
-  
-  #click-target:hover {
-    background-color: #0369a1;
-  }
-  
-  
+  background-color: #222;
+  color: white;
+  font-family: sans-serif;
+  margin: 40px;
+  background-image: url("Bakgrund.jpg");
+}
+
+.stats {
+  position: absolute;
+  top: -40px;
+  left: 170px;
+  text-align: center;
+  font-size: 25px;
+}
+
+.pizza-area {
+  position: absolute;
+  top: 180px;
+  left: 40px;
+}
+
+.shop {
+  position: absolute;
+  top: 90px;
+  right: 190px;
+  width: 300px;
+}
+
+#click-target {
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  background: none;
+}
+
+#click-target:hover {
+  transform: scale(1.05);
+}
+
+#click-target img {
+  width: 500px;
+  height: 500px;
+  object-fit: cover; /*gör så bilden passar*/
+  clip-path: circle(44% at 49.5% 51.5%); /* Formar så att bilden blir rund och klipper bort bakgrunden på pizzan*/
+}
+
+#click-target:active img
+{
+  transform: scale(0.95); /* hur stor pizzan blir när man trycker på den*/
+}
+
+.shop-item { /* min shop*/
+  display: block; /*visar shoppen i block format*/
+  width: 100%;
+  padding: 20px;
+  margin-bottom: 12px;
+  margin-top: 40px;
+  background: transparent;
+  height: 75px;
+  font-size: 25px;
+  color: black;
+  font-weight: bold;
+  text-align: center;
+  cursor: pointer; /* gör så muspekaren ändras*/
+  border: none;
+}
+
+.shop-item:hover{
+  color: antiquewhite;
+  border-radius: 6px;
+}

@@ -2,24 +2,41 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Reactor Clicker</title>
+  <title>Pizza Clicker</title>
   <link rel="stylesheet" href="Style.css">
   <script src="Script.js" defer></script>
 </head>
 <body>
 
-  <div class="container">
-    <h1>Reactor Clicker</h1>
+  <div class="stats">
+    <h1>Pizza Clicker</h1>
+    <p>Pizza slices: <span id="score">0</span></p>
+    <p>Per second: <span id="cps">0</span></p>
+  </div>
 
-    <div class="score-board">
-      <p>Energy: <span id="score">0</span></p>
-      <p>Per second: <span id="cps">0</span></p>
-    </div>
+  <div class="pizza-area">
+    <button id="click-target">
+      <img src="PIZZA.jpg" alt="Pizza">
+    </button>
+  </div>
 
-    
-    <div class="clicker">
-      <button id="click-target">Generate Energy</button>
-    </div>
+  <div class="shop">
+    <button class="shop-item" id="buy-oven">
+      Oven - Cost: <span id="oven-cost">15</span> (Owned: <span id="oven-count">0</span>)
+    </button>
+
+    <button class="shop-item" id="buy-chef">
+      Chef - Cost: <span id="chef-cost">100</span> (Owned: <span id="chef-count">0</span>)
+    </button>
+
+    <button class="shop-item" id="buy-delivery">
+      Delivery - Cost: <span id="delivery-cost">500</span> (Owned: <span id="delivery-count">0</span>)
+    </button>
+
+    <button class="shop-item" id="buy-pizzeria">
+      Pizzeria - Cost: <span id="pizzeria-cost">100</span> (Owned: <span id="pizzeria-count">0</span>)
+    </button>
+  </div>
 
 </body>
 </html>
